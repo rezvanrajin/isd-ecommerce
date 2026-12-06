@@ -9,3 +9,4 @@ use Illuminate\Support\Facades\Auth;
 class AdminAuthController extends Controller
 {
     
+}
